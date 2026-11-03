@@ -8,7 +8,7 @@ With FSRS, many people grade pass/fail: Again when you forgot, Good when you rem
 
 ## Install
 
-- **AnkiWeb**: Tools > Add-ons > Get Add-ons, then paste the add-on code from the AnkiWeb listing.
+- **AnkiWeb**: Tools > Add-ons > Get Add-ons, then enter code `768392866` and restart Anki. Listing: <https://ankiweb.net/shared/info/768392866>
 - **From file**: download `two-button-decks.ankiaddon` from the [latest release](https://github.com/ali-rajabpour/anki-two-button-decks/releases/latest), then Tools > Add-ons > Install from file. Restart Anki.
 
 Requires Anki 23.10 or later (the version that brought FSRS and the v3-only scheduler). Developed against 26.09.
